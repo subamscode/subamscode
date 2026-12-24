@@ -35,5 +35,5 @@ Connect with me:
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 
-\<h3 align="center">⭐ Thanks for visiting my profile! Keep Coding, Keep Growing! 🚀\</h3>
+⭐ Thanks for visiting my profile! Keep Coding, Keep Growing! 🚀
 
